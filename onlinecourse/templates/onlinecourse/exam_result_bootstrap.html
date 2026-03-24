@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exam Results for {{ course.name }}</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+</head>
+<body>
+<div class="container mt-5">
+    <div class="alert alert-success mt-4">
+        <h4 class="alert-heading">Congratulations!</h4>
+        <p>You have successfully passed the exam.</p>
+        <hr>
+        <p class="mb-0">Your final score is: <b>{{ score }}%</b>.</p>
+    </div>
+    <a href="{% url 'onlinecourse:course_details' course.id %}" class="btn btn-primary">Back to Course</a>
+</div>
+</body>
+</html>
